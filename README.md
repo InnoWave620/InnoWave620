@@ -1,6 +1,6 @@
 # Senzo Calvin Shinga
 
-## Full-Stack Developer | Mobile App Developer | Integration Developer | Founder of InnoWave620
+## Full-Stack Developer | Mobile App Developer | Integration Developer | Founder of Zelvaxis Intelligence
 
 Welcome to my GitHub profile.
 
@@ -12,7 +12,7 @@ My work spans full-stack development, cross-platform mobile development, API int
 
 ## About Me
 
-* Founder of InnoWave620
+* Founder of Zelvaxis Intelligence
 * Systems Development Graduate from WeThinkCode_
 * Full-Stack Developer
 * Mobile Application Developer
