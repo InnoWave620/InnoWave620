@@ -1,58 +1,65 @@
 # Senzo Calvin Shinga
 
-## Full-Stack Developer | Mobile App Developer | Integration Developer | Founder of Zelvaxis Intelligence
+## Full-Stack Developer (AI-Driven Development) | Mobile App Developer | Integration Developer | Founder of Zelvaxis Intelligence
 
 Welcome to my GitHub profile.
 
-I'm a software developer with experience building web applications, mobile applications, enterprise integrations, and AI-powered solutions. I enjoy solving complex problems, designing scalable systems, and creating products that deliver real value to users and businesses.
+I'm a Full-Stack Developer with **2 years of experience** specializing in **AI-driven development**, building web applications, cross-platform mobile apps, enterprise integrations, and intelligent software solutions. I enjoy solving complex problems, designing scalable systems, and creating products that deliver real value to users and businesses.
 
-My work spans full-stack development, cross-platform mobile development, API integrations, enterprise middleware, and cybersecurity-focused development practices. I am particularly interested in building technology that improves efficiency, automates processes, and creates opportunities for people and organizations.
+My work spans AI-powered full-stack engineering, mobile development, API integrations, enterprise middleware, and cybersecurity-focused development practices. I am particularly focused on building technology that improves efficiency, automates workflows, and creates opportunities for people and organizations.
 
 ---
 
 ## About Me
 
-* Founder of Zelvaxis Intelligence
-* Systems Development Graduate from WeThinkCode_
-* Full-Stack Developer
-* Mobile Application Developer
-* webMethods Integration Developer
-* Cybersecurity Enthusiast
-* AI Solutions Builder
+- Full-Stack Developer with 2 years of experience specializing in AI-driven development
+- Founder of Zelvaxis Intelligence
+- Systems Development Graduate from WeThinkCode_
+- Mobile Application Developer
+- webMethods Integration Developer
+- Cybersecurity Enthusiast
+- AI Solutions Builder
 
 ---
 
 ## Areas of Expertise
 
+### AI-Driven Development
+
+- Building AI-powered web and mobile applications
+- Integrating LLMs and AI APIs into production workflows
+- Intelligent process automation and data-driven features
+- AI-assisted development and rapid prototyping
+
 ### Software Development
 
-* Full-stack web application development
-* Frontend architecture and user experience design
-* Backend development and API design
-* Database design and management
-* System integration and automation
+- Full-stack web application development
+- Frontend architecture and user experience design
+- Backend development and API design
+- Database design and management
+- System integration and automation
 
 ### Mobile Development
 
-* Flutter
-* React Native
-* Cross-platform application development
-* Mobile UI/UX implementation
+- Flutter
+- React Native
+- Cross-platform application development
+- Mobile UI/UX implementation
 
 ### Enterprise Integration
 
-* webMethods Integration Server
-* webMethods Service Designer
-* API Management
-* SOAP and REST services
-* Enterprise Application Integration (EAI)
+- webMethods Integration Server
+- webMethods Service Designer
+- API Management
+- SOAP and REST services
+- Enterprise Application Integration (EAI)
 
 ### Cybersecurity
 
-* Secure software development practices
-* Authentication and authorization
-* API security
-* Security-focused system design
+- Secure software development practices
+- Authentication and authorization
+- API security
+- Security-focused system design
 
 ---
 
@@ -60,33 +67,33 @@ My work spans full-stack development, cross-platform mobile development, API int
 
 ### Frontend
 
-* React
-* TypeScript
-* JavaScript
-* HTML5
-* CSS3
-* Three.js
+- React
+- TypeScript
+- JavaScript
+- HTML5
+- CSS3
+- Three.js
 
 ### Mobile
 
-* Flutter
-* Dart
-* React Native
+- Flutter
+- Dart
+- React Native
 
 ### Backend
 
-* Node.js
-* Express.js
-* REST APIs
-* SQL Databases
+- Node.js
+- Express.js
+- REST APIs
+- SQL Databases
 
 ### Tools
 
-* Git
-* GitHub
-* Docker
-* Linux
-* Agile Development Methodologies
+- Git
+- GitHub
+- Docker
+- Linux
+- Agile Development Methodologies
 
 ---
 
@@ -116,13 +123,13 @@ Integration projects built using webMethods to facilitate secure communication a
 
 ## Current Interests
 
-* Artificial Intelligence
-* Cybersecurity
-* Enterprise Integration
-* Mobile Development
-* API Architecture
-* Cloud Technologies
-* Digital Transformation
+- Artificial Intelligence & AI-Driven Engineering
+- Cybersecurity
+- Enterprise Integration
+- Mobile Development
+- API Architecture
+- Cloud Technologies
+- Digital Transformation
 
 ---
 
